@@ -73,6 +73,7 @@ span{
   margin-right: -12%;
  display: flex;
  align-items: center;
+ flex-direction: column;
   
 }
 
